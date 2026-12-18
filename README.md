@@ -28,6 +28,7 @@ if answer =="1982":
     score += 1
 The script repeats this patterns for all four question . 
 
+
 ##How the program runs 
 - Python executes and reads the file
 - The score is reset to 0
