@@ -7,8 +7,40 @@ This a quiz with four general knowledge questions.The quiz adds one point for ea
 1) Have Python 3 installed
 2) A terminal (windows powershell or command prompt)
 
+## How the code works 
+
+-'if' statement compares the entered answers by the user with the answers written in the code. 
+-The 'print()' function displays the title and question in the terminal to the user. 
+-The 'score +=1' adds one point when the user gets an answer correct.
+-The 'score = 0' makes variables which store the number of correct answers given by the user.
+-The 'input()' function asks users to type a answer 
+
+The format of the code is :
+
+#Displays a question
+print("3.When was football manager created?")
+
+#Request and store an answer
+answer1 = input("Enter your answer")
+
+#If the user gets the correct answer it adds a point 
+if answer =="1982":
+    score += 1
+The script repeats this patterns for all four question . 
+
+##How the program runs 
+- Python executes and reads the file
+- The score is reset to 0
+- The user is presented with question 1
+- The user needs to enter an answer 
+- The users entered answer is compared with the answer written in the code
+- If the answers match ,the score goes up by 1
+- After the fourth question the script prints the score out of 4
+
+
+
 ##Starting the quiz 
-1) first open windows powershellAttach files by dragging & dropping, selecting or pasting them.
+1) first open windows powershell Attach files by dragging & dropping, selecting or pasting them.
 
 2) change to the folder containing the quiz
 3) start the quiz : ```powershell
