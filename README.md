@@ -40,12 +40,11 @@ The script repeats this patterns for all four question .
 
 
 ##Starting the quiz 
-1) first open windows powershell Attach files by dragging & dropping, selecting or pasting them.
+1) First open a terminal like window powershell
+2) Then attach the file or the folder where the file is saved or navigate to a folder 
+3) Then Run the python file by writing the command : python "General-knowledge-quiz"
+4) Finally the quiz will start to present the user with questions 
 
-2) change to the folder containing the quiz
-3) start the quiz : ```powershell
-                    python"General-knowledge-quiz"
-                   ```
 
 ## Playing the Quiz 
 
